@@ -1,0 +1,27 @@
+---
+title: "Building This Site"
+date: "2026-07-28"
+excerpt: "A quick look at the stack behind this portfolio: Next.js, Tailwind, and MDX."
+tags: ["nextjs", "tailwind", "mdx"]
+---
+
+This site is built with **Next.js** (App Router) and **Tailwind CSS**, with a
+dark, terminal-inspired theme and a light/dark toggle.
+
+## The stack
+
+- Next.js + TypeScript for the app itself
+- Tailwind CSS for styling, `@tailwindcss/typography` for this blog's prose styling
+- Framer Motion for scroll-triggered animations
+- MDX + `gray-matter` for blog posts, written locally and published via `git push`
+
+## A code block, for testing
+
+```ts
+function greet(name: string): string {
+  return `Hello, ${name}!`;
+}
+```
+
+Code blocks are syntax-highlighted at build time, so no client-side
+JavaScript is needed just to color some text.
